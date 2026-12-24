@@ -4,7 +4,7 @@ public class MajorityElement {
         int candidate = 0;
         int count = 0;
 
-        // Первый проход: ищем кандидата
+        // ищем кандидата
         for (int x : nums) {
             if (count == 0) {
                 candidate = x;
@@ -16,7 +16,7 @@ public class MajorityElement {
             }
         }
 
-        // Второй проход: проверяем кандидата
+        // проверяем кандидата
         int cnt = 0;
         for (int x : nums) {
             if (x == candidate) cnt++;
@@ -25,7 +25,7 @@ public class MajorityElement {
         if (cnt > nums.length / 2) {
             return candidate;
         }
-        return -1; // мажоритарного элемента нет
+        return -1; // такого элемента нет
     }
 
     public static void main(String[] args) {
